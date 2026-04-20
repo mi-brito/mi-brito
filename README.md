@@ -1,14 +1,12 @@
-# Hi, I'm Miguel Brito
+# Hi World! 🍃 My name is Miguel Brito.
 
-**Computer Science @ UNAM | Exchange @ TU Munich**
-Building scalable systems using **data, backend engineering, and optimization**.
-
+**Computer Science @ UNAM | Exchange @ TU Munich** | Developer | Tech for climate & justice | Founder @codegreenmx | Building local impact with global tools
 ---
 
 ## 🌎 About Me
 
 I'm a Computer Science student focused on designing systems that turn complex data into usable tools.
-My work combines **software engineering, data systems, and backend development**, applying them to sustainability challenges and data pipelines for ….
+My work combines **software engineering, data systems, and backend development**, applying them to sustainability challenges and data pipelines.
 
 * 🎓 UNAM (GPA: 9.3/10)
 * 🌱 Founder of CodeGreen (tech for climate solutions) @codegreenmx
@@ -32,7 +30,6 @@ Developed during my **Social Service at Centro de Ciencias de la Complejidad (C3
 Built a national-scale geospatial dataset integrating 10+ government sources across 2,000+ municipalities, and developed statistical models to analyze drivers of deforestation and policy impact.
 
 → *Data Science · Geospatial · Data Engineering*
-[View Project](#)
 
 ---
 
@@ -77,7 +74,7 @@ Designed to handle structured competition flows and dynamic match generation.
 
 ---
 
-## 🌱 Current Focus
+## 🌳 Current Focus
 
 * Building and improving backend systems and APIs
 * Applying data analysis and ML to sustainability and social challenges in Mexico.
@@ -88,5 +85,5 @@ Designed to handle structured competition flows and dynamic match generation.
 ## 📫 Contact
 
 * Email: [milik098765@gmail.com](mailto:milik098765@gmail.com)
-* LinkedIn: [https://www.linkedin.com/in/miguel-angel-brito-lievano/]
+* LinkedIn: https://www.linkedin.com/in/miguel-angel-brito-lievano/
 * GitHub: https://github.com/mi-brito
