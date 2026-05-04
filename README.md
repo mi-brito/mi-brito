@@ -1,4 +1,4 @@
-# Hi World! 🍃 My name is Miguel Brito.
+# Hi world 🍃 My name is Miguel Brito.
 
 **Computer Science @ UNAM | Exchange @ TU Munich** | Developer | Tech for climate & justice | Founder @codegreenmx | Building local impact with global tools
 ---
